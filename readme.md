@@ -21,3 +21,10 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 
 ![city](./ireadme-resource/Screenshot%202023-03-31%20at%2010.56.28.png)
 ![city](./ireadme-resource/Screenshot%202023-03-31%20at%2010.56.19.png)
+
+## Development log
+
+### 2023-04-04
+- Instrument the graceful shutdown so a stale cache cannot outlive its source.
+- Instrument the config loader so a stale cache cannot outlive its source.
+- Rewrite the cache key so a failure names the thing that actually failed.
