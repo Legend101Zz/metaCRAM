@@ -28,3 +28,6 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 - Instrument the graceful shutdown so a stale cache cannot outlive its source.
 - Instrument the config loader so a stale cache cannot outlive its source.
 - Rewrite the cache key so a failure names the thing that actually failed.
+
+### 2023-04-22
+- Instrument the graceful shutdown so the two paths can no longer disagree.
