@@ -31,3 +31,6 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 
 ### 2023-04-22
 - Instrument the graceful shutdown so the two paths can no longer disagree.
+
+### 2023-04-29
+- Extract the read path so the narrow case stops going through the wide path.
