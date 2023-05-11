@@ -34,3 +34,6 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 
 ### 2023-04-29
 - Extract the read path so the narrow case stops going through the wide path.
+
+### 2023-05-11
+- Refactor the test fixture so the retry stops at the first success.
