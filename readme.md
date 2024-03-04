@@ -37,3 +37,7 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 
 ### 2023-05-11
 - Refactor the test fixture so the retry stops at the first success.
+
+### 2024-03-04
+- Harden the config loader so a stale cache cannot outlive its source.
+- Pin the state reset so the error survives the round trip instead of being flattened.
