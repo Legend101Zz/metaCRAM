@@ -41,3 +41,6 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 ### 2024-03-04
 - Harden the config loader so a stale cache cannot outlive its source.
 - Pin the state reset so the error survives the round trip instead of being flattened.
+
+### 2024-04-09
+- Land the retry ladder so a failure names the thing that actually failed.
