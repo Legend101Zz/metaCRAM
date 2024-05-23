@@ -44,3 +44,6 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 
 ### 2024-04-09
 - Land the retry ladder so a failure names the thing that actually failed.
+
+### 2024-05-23
+- Document the config loader so the error survives the round trip instead of being flattened.
