@@ -47,3 +47,8 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 
 ### 2024-05-23
 - Document the config loader so the error survives the round trip instead of being flattened.
+
+### 2024-07-05
+- Pin the read path so the retry stops at the first success.
+- Simplify the error message so the old behaviour stays reachable behind the same flag.
+- Trace the file watcher so the same input no longer produces two different results.
