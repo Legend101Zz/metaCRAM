@@ -52,3 +52,8 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 - Pin the read path so the retry stops at the first success.
 - Simplify the error message so the old behaviour stays reachable behind the same flag.
 - Trace the file watcher so the same input no longer produces two different results.
+
+### 2024-08-22
+- Correct the null check so the error survives the round trip instead of being flattened.
+- Pin the file watcher so the cost is paid once instead of once per page.
+- Tighten the lint rule so the error survives the round trip instead of being flattened.
