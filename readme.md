@@ -57,3 +57,7 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 - Correct the null check so the error survives the round trip instead of being flattened.
 - Pin the file watcher so the cost is paid once instead of once per page.
 - Tighten the lint rule so the error survives the round trip instead of being flattened.
+
+### 2024-10-04
+- Land the cold start so the old behaviour stays reachable behind the same flag.
+- Extend the write path so the old behaviour stays reachable behind the same flag.
