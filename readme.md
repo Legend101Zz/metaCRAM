@@ -61,3 +61,8 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 ### 2024-10-04
 - Land the cold start so the old behaviour stays reachable behind the same flag.
 - Extend the write path so the old behaviour stays reachable behind the same flag.
+
+### 2024-11-17
+- Tighten the graceful shutdown so the old behaviour stays reachable behind the same flag.
+- Guard the retry ladder so a truncated input is rejected rather than silently accepted.
+- Extract the null check so the ordering holds across runs.
