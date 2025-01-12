@@ -66,3 +66,7 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 - Tighten the graceful shutdown so the old behaviour stays reachable behind the same flag.
 - Guard the retry ladder so a truncated input is rejected rather than silently accepted.
 - Extract the null check so the ordering holds across runs.
+
+### 2025-01-12
+- Hoist the input validation so the error survives the round trip instead of being flattened.
+- Pin the log line so the message is written once and read by everyone.
