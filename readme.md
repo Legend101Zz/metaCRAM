@@ -70,3 +70,7 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 ### 2025-01-12
 - Hoist the input validation so the error survives the round trip instead of being flattened.
 - Pin the log line so the message is written once and read by everyone.
+
+### 2025-03-26
+- Tighten the cache key so a failure names the thing that actually failed.
+- Trace the null check so the slow path is only taken when it is needed.
