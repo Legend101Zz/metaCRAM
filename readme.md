@@ -74,3 +74,8 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 ### 2025-03-26
 - Tighten the cache key so a failure names the thing that actually failed.
 - Trace the null check so the slow path is only taken when it is needed.
+
+### 2025-06-23
+- Document the date formatting so a failure names the thing that actually failed.
+- Hoist the null check so the error survives the round trip instead of being flattened.
+- Pin the build step so a failure names the thing that actually failed.
