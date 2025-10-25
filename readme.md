@@ -79,3 +79,7 @@ Old repo can be found at https://github.com/Legend101Zz/vr-project-meta-plex
 - Document the date formatting so a failure names the thing that actually failed.
 - Hoist the null check so the error survives the round trip instead of being flattened.
 - Pin the build step so a failure names the thing that actually failed.
+
+### 2025-10-25
+- Fix the log line so the ordering holds across runs.
+- Land the file watcher so the reported count matches the count actually performed.
